@@ -3,12 +3,13 @@
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import HeroPersonalLinks from "@/components/sections/hero/HeroPersonalLinks";
 import { Globe, MessageCircle, Sparkles, Brain, Megaphone, LayoutList } from "lucide-react";
+import NavbarLayoutFloatingInline from "@/components/navbar/NavbarLayoutFloatingInline";
 
 export default function PersonalGridTemplatePage() {
     const titleSegments = [
         { type: "text" as const, content: "We craft" },
         { type: "image" as const, src: "http://img.b2bpic.net/free-photo/letter-q-made-green-grass-with-flowers-isolated-white-font-your-design_169016-57325.jpg", alt: "AI Innovation" },
-        { type: "text" as const, content: "AI Automations," },
+        { type: "text" as const, content: "AI Automations,"}, 
         { type: "image" as const, src: "http://img.b2bpic.net/free-photo/glowing-warning-triangle-with-digital-distortion-black-background_84443-91300.jpg", alt: "Digital Marketing" },
         { type: "text" as const, content: "Digital Marketing," },
         { type: "image" as const, src: "http://img.b2bpic.net/free-photo/beautiful-excited-asian-girl-having-fun-awesome-concert-making-rock-n-roll-gesture-showing-tongue-as-smiling-carefree-dancing-cool-music-standing-white-wall_176420-37285.jpg", alt: "AI Website Design" },
@@ -49,6 +50,16 @@ export default function PersonalGridTemplatePage() {
             secondaryButtonStyle="solid"
             headingFontWeight="medium"
         >
+            <NavbarLayoutFloatingInline
+                logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C9gXvKiqeUxpYZSYQSPOgJxRHe/uploaded-1780545729127-u9rhdd35.png"
+                logoAlt="Ai kickstart logo"
+                brandName="Ai kickstart"
+                navItems={[
+                    { name: "Home", id: "/" },
+                    { name: "Contact Us", id: "#" }
+                ]}
+                button={{ text: "Get Started", href: "#" }}
+            />
             <HeroPersonalLinks
                 background={{ variant: "downward-rays-animated-grid" }}
                 title="Unlock Growth with Ai kickstart"
