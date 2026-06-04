@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   description: 'Ai kickstart empowers businesses with custom AI automations, digital marketing strategies, and AI-powered websites. Boost efficiency & growth for your company.',
 };
 
+
 const montserrat = Montserrat({
   variable: "--font-montserrat",
   subsets: ["latin"],
