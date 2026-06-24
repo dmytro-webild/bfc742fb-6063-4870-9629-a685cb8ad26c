@@ -2,7 +2,7 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import HeroPersonalLinks from "@/components/sections/hero/HeroPersonalLinks";
-import { Globe, MessageCircle, Sparkles, Brain, Megaphone, LayoutList } from "lucide-react";
+import { MessageCircle, Sparkles, Brain, Megaphone, LayoutList } from "lucide-react";
 import NavbarLayoutFloatingInline from "@/components/navbar/NavbarLayoutFloatingInline";
 
 export default function PersonalGridTemplatePage() {
@@ -17,7 +17,6 @@ export default function PersonalGridTemplatePage() {
     ];
 
     const socialLinks = [
-        { icon: Globe, label: "Our Website", href: "#" },
         { icon: MessageCircle, label: "Contact Us", href: "#" },
         { icon: Sparkles, label: "AI Insights", href: "#" }
     ];
