@@ -33,7 +33,7 @@ export default function PersonalGridTemplatePage() {
         },
         {
             icon: LayoutList,
-            title: "Build Next-Gen AI Websites",            description: "Develop intelligent, dynamic websites designed for performance and user engagement.",            button: { text: "See Solutions", href: "#" }
+            title: "Build Next-Gen AI Websites",            description: "Develop intelligent, dynamic websites designed for performance and user engagement.",            button: { text: "See Solutions", href: "https://www.aikickstart.com/get-started" }
         }
     ];
 
