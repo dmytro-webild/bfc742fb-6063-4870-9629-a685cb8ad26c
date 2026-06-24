@@ -10,6 +10,7 @@ import { Montserrat } from "next/font/google";
 import { Open_Sans } from "next/font/google";
 import { Manrope } from "next/font/google";
 import { DM_Sans } from "next/font/google";
+import { Mulish } from "next/font/google";
 
 
 
@@ -23,12 +24,13 @@ export const metadata: Metadata = {
 
 
 
-const inter = Inter({
-  variable: "--font-inter",
+
+const mulish = Mulish({
+  variable: "--font-mulish",
   subsets: ["latin"],
 });
-const openSans = Open_Sans({
-  variable: "--font-open-sans",
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
 });
 
@@ -40,7 +42,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <ServiceWrapper>
-        <body className={`${inter.variable} ${openSans.variable} antialiased`}>
+        <body className={`${mulish.variable} ${inter.variable} antialiased`}>
           <Tag />
           {children}
           <script
