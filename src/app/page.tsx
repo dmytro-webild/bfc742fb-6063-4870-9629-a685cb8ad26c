@@ -1,40 +1,14 @@
 "use client";
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
-import HeroPersonalLinks from "@/components/sections/hero/HeroPersonalLinks";
-import { Globe, MessageCircle, Sparkles, Brain, Megaphone, LayoutList } from "lucide-react";
-import NavbarLayoutFloatingInline from "@/components/navbar/NavbarLayoutFloatingInline";
+import HeroWorkScrollStack from "@/components/sections/hero/HeroWorkScrollStack";
+import { Brain, Megaphone, LayoutList } from "lucide-react";
+import NavbarFloatingLogo from "@/components/ui/NavbarFloatingLogo";
 
 export default function PersonalGridTemplatePage() {
-    const titleSegments = [
-        { type: "text" as const, content: "We craft" },
-        { type: "image" as const, src: "http://img.b2bpic.net/free-photo/letter-q-made-green-grass-with-flowers-isolated-white-font-your-design_169016-57325.jpg", alt: "AI Innovation" },
-        { type: "text" as const, content: "AI Automations,"}, 
-        { type: "image" as const, src: "http://img.b2bpic.net/free-photo/glowing-warning-triangle-with-digital-distortion-black-background_84443-91300.jpg", alt: "Digital Marketing" },
-        { type: "text" as const, content: "Digital Marketing," },
-        { type: "image" as const, src: "http://img.b2bpic.net/free-photo/beautiful-excited-asian-girl-having-fun-awesome-concert-making-rock-n-roll-gesture-showing-tongue-as-smiling-carefree-dancing-cool-music-standing-white-wall_176420-37285.jpg", alt: "AI Website Design" },
-        { type: "text" as const, content: "and AI-Powered Websites." }
-    ];
-
-    const socialLinks = [
-        { icon: Globe, label: "Our Website", href: "#" },
-        { icon: MessageCircle, label: "Contact Us", href: "#" },
-        { icon: Sparkles, label: "AI Insights", href: "#" }
-    ];
-
-    const linkCards = [
-        {
-            icon: Brain,
-            title: "Boost Efficiency with AI Automations",            description: "Streamline workflows and optimize operations for businesses small and large.",            button: { text: "Learn More", href: "https://www.aikickstart.com/learn-more" }
-        },
-        {
-            icon: Megaphone,
-            title: "Elevate Your Digital Marketing",            description: "Leverage AI for targeted campaigns, content creation, and measurable growth.",            button: { text: "Discover Strategies", href: "https://www.aikickstart.com/strategies" }
-        },
-        {
-            icon: LayoutList,
-            title: "Build Next-Gen AI Websites",            description: "Develop intelligent, dynamic websites designed for performance and user engagement.",            button: { text: "See Solutions", href: "#" }
-        }
+    const navItems = [
+        { name: "Home", href: "/" },
+        { name: "Contact", href: "/contact" }
     ];
 
     return (
@@ -50,23 +24,30 @@ export default function PersonalGridTemplatePage() {
             secondaryButtonStyle="solid"
             headingFontWeight="medium"
         >
-            <NavbarLayoutFloatingInline
-                logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C9gXvKiqeUxpYZSYQSPOgJxRHe/uploaded-1780545729127-u9rhdd35.png"
-                logoAlt="Ai kickstart logo"
-                brandName="Ai kickstart"
-                navItems={[
-                    { name: "Home", id: "/" },
-                    { name: "Contact Us", id: "#" }
-                ]}
-                button={{ text: "Get Started", href: "https://www.aikickstart.com/get-started" }}
+            <NavbarFloatingLogo
+                logo="Ai kickstart"
+                logoImageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C9gXvKiqeUxpYZSYQSPOgJxRHe/uploaded-1780545729127-u9rhdd35.png"
+                navItems={navItems}
+                ctaButton={{ text: "Get Started", href: "https://www.aikickstart.com/get-started" }}
             />
-            <HeroPersonalLinks
-                background={{ variant: "downward-rays-animated-grid" }}
-                title="Unlock Growth with Ai kickstart"
-                titleSegments={titleSegments}
-                socialLinks={socialLinks}
-                linkCards={linkCards}
-            />
+            <div id="hero" data-section="hero" data-webild-component="HeroWorkScrollStack" data-webild-component-path="@/components/sections/hero/HeroWorkScrollStack">
+                <HeroWorkScrollStack
+                    tag="Innovation"
+                    title="Unlock Growth with"
+                    titleHighlight="Ai kickstart"
+                    description="We craft AI Automations, Digital Marketing strategies, and AI-Powered Websites."
+                    descriptionMuted="Performance-driven solutions for the modern AI era."
+                    primaryButton={{ text: "Get Started", href: "https://www.aikickstart.com/get-started", avatarSrc: "", avatarLabel: "" }}
+                    sectionTag="Services"
+                    sectionTitle="Our Core Expertise"
+                    sectionDescription="Transforming business landscapes through intelligent technology."
+                    items={[
+                        { title: "AI Automations", description: "Boost Efficiency with AI Automations. Streamline workflows and optimize operations.", imageSrc: "http://img.b2bpic.net/free-photo/letter-q-made-green-grass-with-flowers-isolated-white-font-your-design_169016-57325.jpg", tag: "Workflow" },
+                        { title: "Digital Marketing", description: "Elevate Your Digital Marketing. Leverage AI for targeted campaigns and measurable growth.", imageSrc: "http://img.b2bpic.net/free-photo/glowing-warning-triangle-with-digital-distortion-black-background_84443-91300.jpg", tag: "Strategy" },
+                        { title: "Next-Gen Websites", description: "Build Next-Gen AI Websites. Develop intelligent, dynamic sites for performance and user engagement.", imageSrc: "http://img.b2bpic.net/free-photo/beautiful-excited-asian-girl-having-fun-awesome-concert-making-rock-n-roll-gesture-showing-tongue-as-smiling-carefree-dancing-cool-music-standing-white-wall_176420-37285.jpg", tag: "Design" }
+                    ]}
+                />
+            </div>
         </ThemeProvider>
     );
 }
