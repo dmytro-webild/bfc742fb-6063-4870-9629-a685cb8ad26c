@@ -11,6 +11,7 @@ import { Open_Sans } from "next/font/google";
 import { Manrope } from "next/font/google";
 import { DM_Sans } from "next/font/google";
 import { Mulish } from "next/font/google";
+import { Libre_Baskerville } from "next/font/google";
 
 
 
@@ -25,9 +26,11 @@ export const metadata: Metadata = {
 
 
 
-const mulish = Mulish({
-  variable: "--font-mulish",
+
+const libreBaskerville = Libre_Baskerville({
+  variable: "--font-libre-baskerville",
   subsets: ["latin"],
+  weight: ["400", "700"],
 });
 const inter = Inter({
   variable: "--font-inter",
@@ -42,7 +45,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <ServiceWrapper>
-        <body className={`${mulish.variable} ${inter.variable} antialiased`}>
+        <body className={`${libreBaskerville.variable} ${inter.variable} antialiased`}>
           <Tag />
           {children}
           <script
