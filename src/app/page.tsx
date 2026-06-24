@@ -25,15 +25,15 @@ export default function PersonalGridTemplatePage() {
     const linkCards = [
         {
             icon: Brain,
-            title: "Boost Efficiency with AI Automations",            description: "Streamline workflows and optimize operations for businesses small and large.",            button: { text: "Learn More", href: "https://www.aikickstart.com/learn-more" }
+            title: "Boost Efficiency with AI Automations",            description: "Streamline workflows and optimize operations for businesses small and large.",            button: { text: "Learn More", href: "https://gamma.app/docs/Launch-Your-Business-Into-the-AI-Era-3jyrnspfbucg8qn" }
         },
         {
             icon: Megaphone,
-            title: "Elevate Your Digital Marketing",            description: "Leverage AI for targeted campaigns, content creation, and measurable growth.",            button: { text: "Discover Strategies", href: "https://www.aikickstart.com/strategies" }
+            title: "Elevate Your Digital Marketing",            description: "Leverage AI for targeted campaigns, content creation, and measurable growth.",            button: { text: "Discover Strategies", href: "https://gamma.app/docs/Launch-Your-Business-Into-the-AI-Era-3jyrnspfbucg8qn" }
         },
         {
             icon: LayoutList,
-            title: "Build Next-Gen AI Websites",            description: "Develop intelligent, dynamic websites designed for performance and user engagement.",            button: { text: "See Solutions", href: "https://www.aikickstart.com/get-started" }
+            title: "Build Next-Gen AI Websites",            description: "Develop intelligent, dynamic websites designed for performance and user engagement.",            button: { text: "See Solutions", href: "https://gamma.app/docs/Launch-Your-Business-Into-the-AI-Era-3jyrnspfbucg8qn" }
         }
     ];
 
@@ -58,7 +58,7 @@ export default function PersonalGridTemplatePage() {
                     { name: "Home", id: "/" },
                     { name: "Contact Us", id: "#" }
                 ]}
-                button={{ text: "Get Started", href: "https://www.aikickstart.com/get-started" }}
+                button={{ text: "Get Started", href: "https://gamma.app/docs/Launch-Your-Business-Into-the-AI-Era-3jyrnspfbucg8qn" }}
             />
             <HeroPersonalLinks
                 background={{ variant: "downward-rays-animated-grid" }}
