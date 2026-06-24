@@ -25,11 +25,11 @@ export default function PersonalGridTemplatePage() {
     const linkCards = [
         {
             icon: Brain,
-            title: "Boost Efficiency with AI Automations",            description: "Streamline workflows and optimize operations for businesses small and large.",            button: { text: "Learn More", href: "#" }
+            title: "Boost Efficiency with AI Automations",            description: "Streamline workflows and optimize operations for businesses small and large.",            button: { text: "Learn More", href: "https://www.aikickstart.com/learn-more" }
         },
         {
             icon: Megaphone,
-            title: "Elevate Your Digital Marketing",            description: "Leverage AI for targeted campaigns, content creation, and measurable growth.",            button: { text: "Discover Strategies", href: "#" }
+            title: "Elevate Your Digital Marketing",            description: "Leverage AI for targeted campaigns, content creation, and measurable growth.",            button: { text: "Discover Strategies", href: "https://www.aikickstart.com/strategies" }
         },
         {
             icon: LayoutList,
@@ -58,7 +58,7 @@ export default function PersonalGridTemplatePage() {
                     { name: "Home", id: "/" },
                     { name: "Contact Us", id: "#" }
                 ]}
-                button={{ text: "Get Started", href: "#" }}
+                button={{ text: "Get Started", href: "https://www.aikickstart.com/get-started" }}
             />
             <HeroPersonalLinks
                 background={{ variant: "downward-rays-animated-grid" }}
